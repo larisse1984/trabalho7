@@ -1,0 +1,356 @@
+/*padrao de computador*/
+
+
+@media(max-width:4000px){
+
+    .s1{
+        height: 600px;
+        
+        
+    }
+    
+   .ss1 div{
+     border: 1px solid white;
+     height: 20px;
+     font-size: 20px;
+
+   }
+
+   .s2{
+    height: 600px;
+   }
+   .s2 input{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 5px -5px 2px rgb(84, 64, 175);
+    
+   }
+   .s2 h2{
+    font-size:25px;
+    color:rgb(44, 44, 125);
+    }
+    .s2 h1{
+        font-size: 20px;
+        color:rgb(48, 48, 86) ;
+    }
+   
+    
+
+   .s3{
+    height: 600px;
+   }
+   .t1 {
+    margin-top: 200px;
+    color: rgb(19, 19, 32);
+    
+    
+   }
+   .t1 div{
+    padding: 25px;
+    font-size: 27px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+  
+   
+   }
+   
+
+   }
+   .t2 div{
+    padding: 25px;
+    font-size: 20px;
+    overflow-x: hidden;
+    color: rgb(19, 19, 32);
+
+    
+   }
+   .ulis div{
+    border: none;
+
+   }
+   .ulis img{
+    border-radius: 30px;
+    height: 60px;
+    width: 60px;
+    margin-top: 20px;
+   }
+   .ulis h1{
+    padding-top: 40px;
+    color:rgb(33, 33, 96);
+    font-size: 30px;
+
+
+   }
+   body:has(#ulis:target) .ulis{
+        display: block;
+    }
+   .s3 img{
+    margin-top: 20px;
+    border-radius: 20px;
+    height: 30px;
+   }
+   .mais{
+    margin-bottom: 30px;
+   }
+   .usu{
+    background-color: rgb(108, 158, 111);
+    position: fixed;
+    z-index: 2;
+    top: 200px;
+    left: 700px;
+    padding: 50px;
+    display: none;
+    font-size: 30px;
+    color: black;
+
+   }
+   .usu button, input{
+    color: black;
+    background-color: dimgrey;
+    height: 30px;
+   }
+   body:has(#usuario:target) .usu{
+    display: block;
+   }
+   .usu h1{
+    color: black;
+   }
+   .m2{
+    font-size: 20px;
+    background-color: dimgrey;
+    margin-top: 20px;
+   }
+   .m3{
+    font-size: 20px;
+    background-color: RED !important;
+    
+    margin-top: 20px;
+   }
+   
+   .lari{
+    font-size: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+   }
+        
+    
+    
+
+    
+    .s3 img{
+         border-radius: 30px;
+    }
+    .m1{
+        width: 20px;
+    }
+    .imagem input{
+        background-color: gray;
+        width: 80%;
+        font-size: 1.3em;
+        margin: 5px;
+
+    }
+    .imagem input[type="submit"]{
+        color: black;
+        margin-top: 10px;
+        background-color: chartreuse;
+        border: none;
+        height: 30px;
+        cursor: pointer;
+    }
+    .imagem h1{
+        padding: 20px;
+        font-size: 30px;
+        color: rgb(41, 41, 124);
+    }
+    .imagem button{
+        background-color: red;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 20px;
+        font-size: 1.3em;
+        cursor: pointer;
+    }
+    .imagem{
+       background-color:rgba(13, 130, 93, 0.624);
+       position: fixed;
+       z-index: 2;
+       top: 150px;
+       left: 35%;
+       width: 400px;
+       height: 270px;
+       display: none;
+    }
+    body:has(#imagem:target) .imagem{
+        display: block;
+    }
+    
+
+   
+   
+    
+    
+    
+    
+    .editar{
+       background-color:rgba(13, 130, 93, 0.624);
+       position: fixed;
+       z-index: 2;
+       top: 150px;
+       left: 35%;
+       width: 400px;
+       height: 500px;
+       display: none;
+       
+    }
+    .editar input, select{
+        background-color: gray;
+        width: 80%;
+        font-size: 1.3em;
+
+    }
+    .editar input[type="submit"]{
+        color: black;
+        margin-top: 10px;
+        background-color: chartreuse;
+        border: none;
+        height: 30px;
+        cursor: pointer;
+    }
+    .editar h6{
+        margin-top: 5px;
+        margin-bottom: 5px;
+        font-size: em;
+    }
+    .editar button{
+        background-color: red;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 20px;
+        font-size: 1.3em;
+        cursor: pointer;
+    }
+    body:has(#editar:target) .editar{
+        display: block;
+    }
+    .deletar{
+       background-color:rgba(13, 130, 93, 0.624);
+       position: fixed;
+       z-index: 2;
+       top: 150px;
+       left: 35%;
+       width: 400px;
+       height: 500px;
+       display: none;
+       
+    }
+    .deletar input, select,textarea{
+        background-color: gray;
+        width: 80%;
+        font-size: 1.3em;
+
+    }
+    .deletar input[type="submit"]{
+        color: black;
+        margin-top: 10px;
+        background-color: chartreuse;
+        border: none;
+        height: 30px;
+        cursor: pointer;
+    }
+    .deletar h6{
+        margin-top: 5px;
+        margin-bottom: 5px;
+        font-size: em;
+    }
+    .deletar button{
+        background-color: red;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 20px;
+        font-size: 1.3em;
+        cursor: pointer;
+    }
+    body:has(#deletar:target) .deletar{
+        display: block;
+    }
+
+    .cadastrar{
+       background-color:rgba(13, 130, 93, 0.624);
+       position: fixed;
+       z-index: 2;
+       top: 150px;
+       left: 35%;
+       width: 400px;
+       height: 500px;
+       display: none;
+       
+    }
+    .cadastrar input, select,textarea{
+        background-color: gray;
+        width: 80%;
+        font-size: 1.3em;
+
+    }
+    .cadastrar input[type="submit"]{
+        color: black;
+        margin-top: 10px;
+        background-color: chartreuse;
+        border: none;
+        height: 30px;
+        cursor: pointer;
+    }
+    .cadastrar h6{
+        margin-top: 5px;
+        margin-bottom: 5px;
+        font-size: em;
+    }
+    .cadastrar button{
+        background-color: red;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 20px;
+        font-size: 1.3em;
+        cursor: pointer;
+    }
+    body:has(#cadastrar:target) .cadastrar{
+        display: block;
+    }
+
+
+   
+
+
+
+
+
+    
+
+
+/*padrao de tablet*/
+@media(max-width:768px){
+    
+
+
+
+
+
+   
+}
+ /*padrao de celular*/
+ @media(max-width:576PX){
+
+    
+ }
+    
+    
+
+
+
+
+
+    
+
